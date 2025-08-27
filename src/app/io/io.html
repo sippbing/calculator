@@ -1,0 +1,23 @@
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+
+<div class="display-container">
+  <p class="display-value">
+    <ng-container *ngIf="l1 !== null; else emptyL1">{{ l1 }}</ng-container>
+    <ng-template #emptyL1>&nbsp;</ng-template>
+  </p>
+  <p class="display-value">
+    <ng-container *ngIf="operator !== null; else emptyOperator">{{ operator }}</ng-container>
+    <ng-template #emptyOperator>&nbsp;</ng-template>
+  </p>
+</div>
+<input
+  aria-label="Calculator input"
+  type="text"
+  name="io"
+  (keydown)="handleSpecial($event)"
+  (input)="restrictInput($event)"
+  [formControl]="ioVal"
+  autocomplete="off"
+/><br>

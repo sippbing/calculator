@@ -1,0 +1,50 @@
+input {
+  font-family: "Roboto Mono", monospace;
+  width: 258px;
+  padding: 5px;
+  font-size: 20px;
+  border: 2px solid #03565e;
+  border-radius: 5px;
+  text-align: right;
+  display: block;
+  margin: 0 auto;
+  position: relative;
+  left: 8px
+}
+
+div {
+  margin-bottom: 10px;
+}
+
+p {
+  font-family: "Roboto Mono", monospace;
+  width: 255px;
+  padding: 5px;
+  font-size: 20px;
+  text-align: right;
+  margin: 5px 0;
+  margin-left: 15px;
+}
+
+.display-container {
+  min-height: 40px;
+  /* Fixed height for l1 and operator display */
+  margin-bottom: 10px;
+  width: 255px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+  position: relative;
+  right: 5px;
+}
+
+.display-value {
+  min-height: 20px;
+  /* Fixed height for each p element */
+  font-size: 20px;
+  margin: 5px 0;
+  padding: 0;
+  display: block;
+  margin-left: 16px;
+  /* Ensure consistent rendering */
+}

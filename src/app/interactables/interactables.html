@@ -1,0 +1,21 @@
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+
+<div class="button-grid">
+  <button class="red-button" (click)="emitValue('clearline')" aria-label="Clear">C</button>
+  <button class="red-button" (click)="emitValue('clear')" aria-label="All Clear">AC</button>
+  <button class="darker-button" (click)="emitValue('%')">%</button>
+  <button class="darker-button" (click)="emitValue('/')">/</button>
+  @for (symbol of symbols; track symbol) {
+    @if (numbers.includes(symbol)) {
+      <button (click)="emitValue(symbol)">{{ symbol }}</button>
+    } @else if (symbol === '.') {
+      <button class="orange-button" (click)="emitValue(symbol)">{{ symbol }}</button>
+    } @else {
+      <button class="darker-button" (click)="emitValue(symbol)">{{ symbol }}</button>
+    }
+  }
+  <button class="orange-button" (click)="emitValue('sign')" aria-label="Negate">+/-</button>
+  <button class="black-button" (click)="emitValue('=')" aria-label="Equal">=</button>
+</div>
